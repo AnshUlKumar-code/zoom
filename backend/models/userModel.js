@@ -7,7 +7,8 @@ const userSchema=new mongoose.Schema({
         require:true
     },
     password:String,
-    status:String
+    status:String,
+    
 })
 
 const userModel=mongoose.model("user",userSchema)
